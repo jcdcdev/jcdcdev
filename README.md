@@ -33,10 +33,12 @@ mindmap
   root((James))
     Backend
       ASP.NET Core
-      ASP.NET Framework
       MS SQL
       Umbraco CMS (7+)
       Umbraco Forms
+      Umbraco Commerce
+      Umbraco Engage
+      Umbraco Automate
       NuGet
       Hangfire
       UWP
@@ -76,6 +78,7 @@ mindmap
       Bitbucket
       Amazon AWS
       Microsoft Azure
+      Cloudflare Workers
     Documentation
       Feasibility studies
       Technical investigations
@@ -87,9 +90,11 @@ mindmap
     AI
       GitHub Copilot
       MS Copilot
+      Opencode
       Claude Code
       GSD
     Legacy
+      ASP.NET Framework
       Angular JS
       Web Forms
       SOAP
